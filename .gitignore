@@ -1,0 +1,32 @@
+# Node dependencies and compiled output
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+
+# Local secrets/configuration
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Runtime logs (keep README, schemas, and scripts versioned)
+logs/*.jsonl
+logs/*.log
+
+# Generated backup output (keep backup scripts and README)
+backups/database/
+backups/project/
+backups/logs/
+
+# Temporary/editor/OS files
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Historical patch archive
+/archive/
+/PATCH-INSTRUCTIONS.txt
